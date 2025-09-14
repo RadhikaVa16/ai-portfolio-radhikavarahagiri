@@ -1,0 +1,32 @@
+[
+  {
+    "title": "AI Chatbot with Microsoft Copilot",
+    "summary": "Designed and implemented an AI chatbot that reduced client support requests by 35%, improving client satisfaction and efficiency.",
+    "tech_stack": ["Microsoft Copilot", "AI", "Agile"],
+    "demo_link": "—"
+  },
+  {
+    "title": "Power BI KPI Dashboards",
+    "summary": "Built interactive dashboards to track KPIs and reporting metrics, reducing decision latency by 40% and improving executive visibility.",
+    "tech_stack": ["Power BI", "SQL", "Data Visualization"],
+    "demo_link": "—"
+  },
+  {
+    "title": "Third-Party Data Integration (MDHS & Snowflake)",
+    "summary": "Integrated and streamlined third-party data feeds using Snowflake and MDHS, reducing onboarding effort by 30% and ensuring compliance alignment.",
+    "tech_stack": ["Snowflake", "MDHS", "SQL", "Python"],
+    "demo_link": "—"
+  },
+  {
+    "title": "Data Normalization & Automation with Python",
+    "summary": "Developed Python scripts for data validation and normalization, achieving 98% accuracy and automating 80% of manual QA steps.",
+    "tech_stack": ["Python", "Automation", "Data Validation"],
+    "demo_link": "—"
+  },
+  {
+    "title": "Business Workflow Analysis",
+    "summary": "Conducted gap analysis and delivered insights that influenced 3 key product roadmap pivots, aligning with business strategy.",
+    "tech_stack": ["Business Analysis", "Agile", "Process Mapping"],
+    "demo_link": "—"
+  }
+]
